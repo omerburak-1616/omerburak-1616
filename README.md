@@ -1,47 +1,67 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=170&section=header&text=ÖMER%20BURAK%20DURU&fontSize=38&fontColor=00e676&fontAlignY=45&animation=fadeIn&desc=SOFTWARE%20%2F%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descColor=aaaaaa&descAlignY=70"/>
+# ÖMER BURAK DURU
 
-<br/>
+**AI STUDENT · SOFTWARE DEVELOPER · TECHNOLOGY ENTHUSIAST**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=00E676&center=true&vCenter=true&width=500&lines=Building+ideas+into+reality.;Learning.+Creating.+Improving.;Focused+on+technology+and+innovation." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00E676&center=true&vCenter=true&width=500&lines=Building+the+future+with+code.;Learning+something+new+every+day.;Turning+ideas+into+reality." alt="Animated introduction"/>
 
 </div>
 
 ---
 
-### About
+### `01 / ABOUT ME`
 
-```text
-I am a technology enthusiast and aspiring developer.
-Interested in software, artificial intelligence and creative problem solving.
+I'm a technology enthusiast interested in software development and artificial intelligence.
 
-Currently learning, experimenting and building projects.
+I enjoy exploring new technologies, developing applications and improving my technical skills through practical projects.
+
+- Currently studying Artificial Intelligence.
+- Interested in software and mobile development.
+- Exploring game development.
+- Always learning and experimenting.
+
+### `02 / TECHNOLOGIES`
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=00e676)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=00e676)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=00e676)
+![React Native](https://img.shields.io/badge/React_Native-0d0d0d?style=for-the-badge&logo=react&logoColor=00e676)
+![Expo](https://img.shields.io/badge/Expo-0d0d0d?style=for-the-badge&logo=expo&logoColor=00e676)
+![Lua](https://img.shields.io/badge/Lua-0d0d0d?style=for-the-badge&logo=lua&logoColor=00e676)
+![Supabase](https://img.shields.io/badge/Supabase-0d0d0d?style=for-the-badge&logo=supabase&logoColor=00e676)
+![Git](https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=00e676)
+![GitHub](https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=00e676)
+
+</div>
+
+### `03 / CURRENT FOCUS`
+
+```python
+class Developer:
+    def __init__(self):
+        self.interests = [
+            "Artificial Intelligence",
+            "Software Development",
+            "Mobile Applications",
+            "Game Development"
+        ]
+
+        self.mindset = "Never stop learning"
+
+    def build(self):
+        return "Turning ideas into reality"
 ```
 
-### Tech Stack
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,expo,lua,supabase,git,github,vscode&theme=dark&perline=5" />
-
-</div>
-
-### GitHub Overview
+### `04 / GITHUB`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omerburak543&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=00e676&icon_color=00e676&text_color=cccccc" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omerburak543-arch&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=00e676&icon_color=00e676&text_color=cccccc)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omerburak543&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=00e676&text_color=cccccc" />
-
-</div>
-
-### Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=omerburak543&bg_color=0d0d0d&color=00e676&line=00e676&point=ffffff&area=true&hide_border=true" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omerburak543-arch&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=00e676&text_color=cccccc)
 
 </div>
 
@@ -49,12 +69,8 @@ Currently learning, experimenting and building projects.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=omerburak543&label=PROFILE+VIEWS&color=00e676&style=flat-square" />
+**LESS NOISE. MORE CREATION.**
 
-<br/><br/>
-
-**Less noise. More creation.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=5&section=footer"/>
+<img src="https://komarev.com/ghpvc/?username=omerburak543-arch&label=PROFILE+VIEWS&color=00e676&style=flat-square" alt="Profile views"/>
 
 </div>
